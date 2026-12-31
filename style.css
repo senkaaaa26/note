@@ -1,5 +1,5 @@
 /* =========================================================
-   somewhere between memories and letting go — animated diary
+   @livingdumbs - animated diary
    Mobile-first 9:16 · container-query units (cqw / cqh)
    ========================================================= */
 
@@ -130,10 +130,10 @@ body {
   margin: 0;
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
   font-weight: 500;
-  font-size: clamp(10px, 2.95cqw, 15px);
+  font-size: clamp(8px, 1.6cqw, 12px);
   line-height: 1.45;
   letter-spacing: 0.15em;
-  color: rgba(255, 245, 230, 0.94);
+  color: rgba(255, 245, 230, 0.55);
   text-shadow:
     0 1px 2px rgba(6, 10, 24, 0.9),
     0 2px 14px rgba(6, 10, 24, 0.72);

@@ -1,5 +1,5 @@
 /* =========================================================
-   somewhere between memories and letting go — digital diary
+   @livingdumbs - digital diary
    Pure HTML + CSS + JavaScript. No framework, no paid API.
 
    Bagian 1 : utilitas, 6 palette cuaca, langit & kanvas
